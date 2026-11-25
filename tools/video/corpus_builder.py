@@ -95,7 +95,8 @@ class CorpusBuilder(BaseTool):
         "At least one stock source must be configured:\n"
         "  PEXELS_API_KEY for Pexels (free at https://www.pexels.com/api/)\n"
         "  UNSPLASH_ACCESS_KEY for Unsplash (see https://unsplash.com/documentation)\n"
-        "  archive.org, nasa, and wikimedia work without API keys"
+        "  Keyless sources: archive.org, nasa, wikimedia, openverse, inaturalist,\n"
+        "  gbif, openclipart, and osm_carto work without API keys"
     )
     agent_skills = []
 
